@@ -18,8 +18,8 @@ importers:
         specifier: ^0.13.4
         version: 0.13.4
       semver:
-        specifier: ^7.7.2
-        version: 7.7.2
+        specifier: ^7.8.6
+        version: 7.8.6
       typescript:
         specifier: ^5.8.3
         version: 5.8.3
@@ -47,8 +47,8 @@ packages:
     resolution: {integrity: sha512-QNI2ChmuioGC1/xjyYwyZYADILWyW6AmS1UH6gDj/SFUUUS4MBAWs/7mxnkRPc/F4iHezDP+O8t0dO8WHiEOdg==}
     engines: {node: '>=6'}
 
-  semver@7.7.2:
-    resolution: {integrity: sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -80,7 +80,7 @@ snapshots:
 
   semiver@1.1.0: {}
 
-  semver@7.7.2: {}
+  semver@7.8.6: {}
 
   typescript@5.8.3: {}
 
